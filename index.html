@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国际象棋游戏</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>♔ 国际象棋游戏 ♔</h1>
+        </header>
+        
+        <div class="game-info">
+            <div class="player-info">
+                <span class="player-label">白方:</span>
+                <span class="player-name">玩家1</span>
+            </div>
+            <div class="turn-indicator">
+                <span id="current-turn">轮到: 白方</span>
+            </div>
+            <div class="player-info">
+                <span class="player-label">黑方:</span>
+                <span class="player-name">玩家2</span>
+            </div>
+        </div>
+        
+        <div class="chess-board" id="chess-board">
+            <!-- 棋盘将通过JavaScript动态生成 -->
+        </div>
+        
+        <div class="game-controls">
+            <button id="new-game-btn" class="btn">新游戏</button>
+            <button id="reset-btn" class="btn">重置</button>
+            <button id="undo-btn" class="btn">撤销</button>
+        </div>
+        
+        <div class="game-status">
+            <div id="status-message">游戏开始！白方先行</div>
+            <div id="move-history">
+                <h3>移动历史</h3>
+                <div id="moves-list"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html> 
